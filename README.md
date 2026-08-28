@@ -1,307 +1,294 @@
 <div align="center">
 
-Kevin Ortiz
+¡Hola! Soy Kevin Ortiz 👋
 
-Senior Software Developer
+Desarrollador Senior de Software
 
-C# / .NET · Flutter · SQL Server · APIs · Integrations · Analytics · Geospatial
+C# / .NET · Flutter · SQL Server · APIs · Integraciones · Analytics · Geospatial
 
-🎓 M.Sc. in Visual Analytics & Big Data
+🎓 Máster en Visual Analytics & Big Data
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=950&lines=Software+Engineering+%C2%B7+.NET+%C2%B7+Mobile+%C2%B7+Data+%C2%B7+Geospatial;Building+software+for+real-world+operations;Turning+complex+processes+into+software+solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=950&lines=Desarrollo+de+software+%C2%B7+Datos+%C2%B7+Mobile+%C2%B7+Geospatial;Construyendo+soluciones+para+problemas+reales;De+la+idea+al+sistema%3A+an%C3%A1lisis%2C+c%C3%B3digo+y+datos" alt="Typing SVG" />
 
 </div>
 
-About Me
+👨‍💻 Sobre mí
 
-I am a Senior Software Developer focused on designing and building enterprise software, mobile applications, system integrations, data-driven platforms and geospatial solutions.
+Soy Desarrollador Senior de Software con experiencia en el diseño y desarrollo de soluciones empresariales, aplicaciones móviles, integraciones, automatización y plataformas orientadas a datos.
 
-My experience combines software engineering with real-world operational processes, allowing me to work across the full lifecycle of a solution: requirements analysis, business rules, data modeling, backend development, APIs, mobile applications, integrations, reporting and continuous improvement.
+Me gusta trabajar en proyectos donde no basta con escribir código: primero hay que entender el proceso, las reglas del negocio y cómo se usa realmente el sistema.
 
-I hold a Master's Degree in Visual Analytics & Big Data, complementing my software development background with data analysis, visualization and decision-support capabilities.
+He participado en el desarrollo de soluciones tipo CRM, ERP, sistemas operativos, aplicaciones móviles, seguimiento de rutas, integraciones con APIs, telemetría, biometría, reportes y análisis de datos.
 
-I am particularly interested in projects where multiple disciplines converge:
+También cuento con un Máster en Visual Analytics & Big Data, por lo que una parte importante de mi perfil combina desarrollo de software con análisis, visualización y aprovechamiento de información.
 
-Software Engineering · Data · Automation · Mobile · Geospatial · Business Operations
+Software · Datos · Automatización · Mobile · Geospatial · Operación real
 
-Professional Profile
+🚀 En qué me especializo
 
-Software Engineering
-├── Enterprise Applications
-├── Backend Development
-├── API Design & Integrations
-├── Mobile Development
-├── Database Design
-├── Business Logic
-├── Process Automation
-├── Data & Analytics
-└── Geospatial Systems
+Desarrollo de software empresarial.
 
-Core Experience
+Backend con C# y .NET.
 
-Enterprise software development for real operational environments.
+Diseño y mantenimiento de bases de datos con SQL Server.
 
-Backend development with C# and .NET.
+Diseño, consumo e integración de APIs REST.
 
-Database design and complex business logic with SQL Server.
+Integraciones entre sistemas y servicios externos.
 
-Design, consumption and integration of REST APIs.
+Desarrollo móvil con Flutter y Dart.
 
-Integration with third-party platforms and external services.
+Aplicaciones para Android e iOS.
 
-Mobile application development with Flutter and Dart.
+Plataformas CRM y ERP.
 
-Cross-platform development for Android and iOS.
+Automatización de procesos administrativos y operativos.
 
-CRM and ERP platforms.
+Dashboards, indicadores y reportes.
 
-Administrative and operational process automation.
+Procesamiento y análisis de datos.
 
-Dashboards, KPIs and operational reporting.
+Sistemas GPS, rutas, mapas y soluciones geoespaciales.
 
-GPS, route monitoring and geospatial systems.
+Generación de documentos PDF y Excel.
 
-Data processing, analytics and visualization.
+Autenticación, roles, permisos y flujos de autorización.
 
-Generation of PDF and Excel reports.
+🧩 Proyectos destacados
 
-Authentication, authorization, roles and permissions.
+🏢 CRM Empresarial
 
-Featured Projects
+Diseño y desarrollo de una plataforma orientada a centralizar procesos comerciales, administrativos y operativos.
 
-Enterprise CRM Platform
+Funcionalidades trabajadas
 
-Design and development of an enterprise platform focused on commercial, administrative and operational process management.
+Prospectos y clientes.
 
-Key Areas
+Seguimiento comercial.
 
-Customer and prospect management.
+Cotizaciones.
 
-Quotations and commercial workflows.
+Productos y servicios.
 
-Products and service catalogs.
+Usuarios, roles y permisos.
 
-Users, roles and permissions.
+Sucursales y catálogos.
 
-Authorization flows.
+Flujos de autorización.
 
-Operational tracking.
+Documentos.
 
-Document management.
+Historial de operaciones.
 
-Reporting and dashboards.
+Reportes y dashboards.
 
-External system integrations.
+Integraciones con otros sistemas.
 
-Business process automation.
+Seguimiento de procesos y servicios.
 
-Technology
+Stack
 
 C# .NET ASP.NET MVC SQL Server Dapper Entity Framework REST APIs JavaScript Bootstrap
 
-ERP & Business Management Systems
+🧠 ERP y sistemas de gestión
 
-Development and evolution of business-management modules designed to digitize administrative and operational processes.
+Desarrollo y evolución de módulos destinados a digitalizar procesos internos y convertir reglas administrativas en lógica de software mantenible.
 
-Areas Developed
+Áreas trabajadas
 
-Human Resources.
+Recursos Humanos.
 
-Attendance management.
+Asistencia.
 
-Work schedules.
+Horarios.
 
-Payroll pre-processing.
+Prenómina.
 
-Vacation management.
+Vacaciones.
 
-Authorization workflows.
+Autorizaciones.
 
-Organizational hierarchies.
+Jerarquías organizacionales.
 
-Inventory.
+Inventarios.
 
-Asset management.
+Activos.
 
-Assignment and custody records.
+Resguardos.
 
-Returns.
+Devoluciones.
 
-Maintenance.
+Mantenimientos.
 
-Internal requests.
+Solicitudes internas.
 
-Reporting.
+Reportes.
 
-PDF and Excel document generation.
+Automatización de cálculos.
 
-Automated calculations and validations.
+Exportaciones PDF y Excel.
 
-A major part of this work involves translating real business rules into maintainable and verifiable software logic.
-
-Technology
+Stack
 
 C# .NET ASP.NET MVC SQL Server Entity Framework Dapper Stored Procedures
 
-Fleet & Route Tracking Platform
+🚛 Plataforma de seguimiento de rutas y unidades
 
-Development of an operational monitoring platform that processes GPS and telemetry information to analyze routes, vehicle activity and operational performance.
+Sistema para monitoreo y análisis de operaciones mediante información GPS y telemetría.
 
-Key Features
+Funcionalidades
 
-Real-time fleet monitoring.
+Seguimiento de unidades.
 
-GPS positioning.
+Posicionamiento GPS.
 
-Historical route reconstruction.
+Monitoreo en tiempo real.
 
-Route progress analysis.
+Históricos de recorrido.
 
-Work-shift tracking.
+Seguimiento de jornadas.
 
-Operational indicators.
+Rutas programadas.
 
-Interactive maps.
+Avance de rutas.
 
-Distance calculations.
+Cálculo de distancias.
 
-Geographic zones.
+Indicadores operativos.
 
-External telematics integration.
+Mapas interactivos.
 
-Route and vehicle status analysis.
+Zonas geográficas.
 
-Technology
+Integración con plataformas de telemetría.
+
+Stack
 
 C# .NET SQL Server Geotab SDK REST APIs Leaflet JavaScript GIS
 
-Mobile Medical Appointment Application
+🩺 Aplicación móvil de citas médicas
 
-Mobile application focused on the management of medical appointments and related user workflows.
+Aplicación móvil orientada a la administración de citas y procesos relacionados con atención médica.
 
-The project involves interaction between a mobile client, backend services and API-based data exchange.
+El proyecto contempla integración entre aplicación móvil, servicios backend y APIs.
 
-Technology
-
-Flutter Dart REST APIs Android iOS
-
-CRM Companion Mobile Application
-
-Mobile application designed to extend selected CRM capabilities to users working outside a traditional desktop environment.
-
-Its goal is to move operational processes closer to field users while maintaining integration with the central platform.
-
-Technology
+Stack
 
 Flutter Dart REST APIs Android iOS
 
-Biometric System Integration
+📱 Aplicación móvil complementaria de CRM
 
-Development of software integrations with external biometric and attendance-management platforms.
+Aplicación diseñada para extender funcionalidades de una plataforma CRM hacia dispositivos móviles.
 
-Key Areas
+El objetivo es permitir que determinados procesos puedan realizarse desde campo y mantenerse sincronizados con la plataforma central.
 
-API authentication.
+Stack
 
-Employee data synchronization.
+Flutter Dart REST APIs Android iOS
 
-Attendance validation.
+🧬 Integración con sistemas biométricos
 
-Shift and schedule processing.
+Desarrollo de soluciones conectadas con plataformas externas de control biométrico y asistencia.
 
-Duplicate-operation prevention.
+Funcionalidades
 
-Business-rule validation.
+Autenticación mediante API.
 
-Operational control.
+Consulta y sincronización de empleados.
 
-Internal process automation.
+Validación de asistencia.
 
-Technology
+Procesamiento de jornadas.
+
+Reglas por horarios y turnos.
+
+Prevención de registros duplicados.
+
+Automatización de procesos internos.
+
+Stack
 
 C# .NET REST API JWT SQL Server Dapper
 
-Operational Control Systems
+⚙️ Sistemas de control operativo
 
-Development of systems intended to replace manual workflows with traceable digital processes.
+Desarrollo de herramientas para sustituir procesos manuales por flujos digitales trazables.
 
-Examples include:
+Algunos ejemplos:
 
-Service control.
+Control de servicios.
 
-Request tracking.
+Solicitudes.
 
-Assignments.
+Seguimiento.
 
-Inventory.
+Inventarios.
 
-Deliveries.
+Entregas.
 
-Validations.
+Validaciones.
 
-Evidence management.
+Evidencias.
 
-Historical records.
+Historiales.
 
-Operational reporting.
+Reportes.
 
-PDF generation.
+Generación de documentos.
 
-Excel exports.
+Control de acceso por roles y permisos.
 
-Role-based access control.
+🎮 Game Development
 
-Game Development
+También trabajo en proyectos propios relacionados con desarrollo de videojuegos.
 
-Alongside enterprise development, I am also working on personal game-development projects.
+🚀 Proyecto de videojuego espacial
 
-🚀 Space Exploration Game
+Estado: En desarrollo
 
-Status: In Development
+Proyecto personal enfocado en experimentar con sistemas de juego, exploración y mecánicas relacionadas con naves.
 
-Personal game project focused on spacecraft, exploration and gameplay systems.
+Áreas que estoy explorando:
 
-Areas currently being explored:
+Arquitectura de gameplay.
 
-Gameplay architecture.
+Movimiento y navegación.
 
-Movement and navigation.
+Sistemas de progresión.
 
-Progression systems.
+Diseño de mundo.
 
-World design.
+Mecánicas.
 
-Gameplay mechanics.
+UI/UX para videojuegos.
 
-Game UI/UX.
+Programación de sistemas.
 
-Systems programming.
+🃏 Proyecto de videojuego de cartas
 
-🃏 Card-Based Game
+Estado: En desarrollo
 
-Status: In Development
+Proyecto personal basado en mecánicas de cartas, reglas, progresión y diseño de sistemas.
 
-Personal game project centered around card-based mechanics, rules, progression and system design.
+Áreas que estoy explorando:
 
-Areas being explored:
+Sistemas de cartas.
 
-Card systems.
+Estados de juego.
 
-Gameplay state management.
+Reglas y condiciones.
 
-Rule-based systems.
-
-Progression.
+Progresión.
 
 Balance.
 
-Game architecture.
+Arquitectura.
 
-Interaction systems.
+Interacción entre sistemas.
 
-Technology Stack
+🛠️ Stack tecnológico
 
 Backend & Enterprise
 
@@ -312,9 +299,9 @@ Backend & Enterprise
   <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API">
 </p>
 
-ASP.NET MVC Entity Framework Dapper JWT Business Logic Integrations Automation
+ASP.NET MVC Entity Framework Dapper JWT Business Logic Integraciones Automatización
 
-Mobile
+📱 Mobile
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
@@ -323,7 +310,7 @@ Mobile
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS">
 </p>
 
-Databases & Data
+🗄️ Base de datos & Data
 
 <p>
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
@@ -332,9 +319,9 @@ Databases & Data
   <img src="https://img.shields.io/badge/Visual_Analytics-7B1FA2?style=for-the-badge" alt="Visual Analytics">
 </p>
 
-T-SQL Stored Procedures Relational Modeling Data Processing KPIs Reporting Dashboards
+T-SQL Stored Procedures Modelado relacional Data Processing KPIs Reporting Dashboards
 
-Web
+🌐 Web
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
@@ -345,7 +332,7 @@ Web
 
 JavaScript jQuery Bootstrap DataTables Razor Views
 
-Geospatial & Tracking
+🗺️ Geospatial & Tracking
 
 <p>
   <img src="https://img.shields.io/badge/GIS-2E7D32?style=for-the-badge" alt="GIS">
@@ -354,30 +341,31 @@ Geospatial & Tracking
   <img src="https://img.shields.io/badge/Geotab-0078D4?style=for-the-badge" alt="Geotab">
 </p>
 
-APIs & Integrations
+🔌 APIs e integraciones
 
-A significant part of my professional experience involves connecting independent systems and converting information from multiple sources into reliable application workflows.
+Una parte importante de mi experiencia consiste en conectar sistemas independientes y convertir información proveniente de diferentes plataformas en procesos útiles para una aplicación.
 
-REST APIs
-├── Authentication / JWT
-├── External Services
-├── GPS & Telemetry
+APIs & Integraciones
+├── REST APIs
+├── JWT / Authentication
+├── Servicios externos
+├── GPS & Telemetría
 ├── Geotab
-├── Biometric Systems
-├── Mobile Applications
-├── Enterprise Platforms
-├── JSON Processing
-└── Data Synchronization
+├── Sistemas biométricos
+├── Aplicaciones móviles
+├── Plataformas empresariales
+├── Procesamiento JSON
+└── Sincronización de información
 
-My goal when designing integrations is to maintain clear boundaries between systems, reduce unnecessary dependencies and make each component easier to evolve.
+Procuro diseñar integraciones con límites claros entre sistemas y evitando dependencias innecesarias.
 
-Data & Visual Analytics
+📊 Data & Visual Analytics
 
-My background in Visual Analytics & Big Data complements my software engineering experience.
+Mi formación en Visual Analytics & Big Data complementa mi experiencia en desarrollo de software.
 
-I am interested in building systems that do more than store information: applications should be able to transform operational data into useful knowledge for decision-making.
+Me interesa construir sistemas que no se limiten a almacenar datos, sino que permitan transformarlos en información útil para la operación y la toma de decisiones.
 
-Areas of interest and experience include:
+Áreas relacionadas:
 
 Visual Analytics.
 
@@ -399,33 +387,33 @@ Reporting.
 
 Business Intelligence.
 
-Report automation.
+Automatización de reportes.
 
-Geospatial & Location Intelligence
+🗺️ Geospatial & Location Intelligence
 
-I have a strong interest in systems where geographic information is part of the business logic.
+Tengo especial interés en los sistemas donde la ubicación forma parte de la lógica del negocio.
 
-Areas I have worked with include:
+He trabajado con conceptos como:
 
 GPS.
 
-Georeferencing.
+Georreferenciación.
 
-Vehicle tracking.
+Seguimiento de unidades.
 
-Routes.
+Rutas.
 
-Historical trips.
+Históricos de recorrido.
 
-Geographic coordinates.
+Coordenadas.
 
-Zones.
+Zonas.
 
-Distance calculations.
+Distancias.
 
-Interactive maps.
+Mapas interactivos.
 
-Telemetry.
+Telemetría.
 
 Geotab.
 
@@ -433,309 +421,248 @@ Leaflet.
 
 GIS.
 
-One of the areas I am particularly interested in continuing to explore is the intersection of:
+Software + Mapas + GPS + Datos + Operación
 
-Software + Maps + GPS + Data + Business Operations
+es una combinación que me interesa seguir explorando.
 
-Beyond Software
+🌎 Más allá del código
 
-My interests extend beyond software engineering into technology, history, science, exploration, craftsmanship, physical development and the unknown.
+No todo es programar. También me gusta aprender, explorar y crear cosas fuera del mundo estrictamente tecnológico.
 
 <details>
-<summary><strong>💻 Technology & Creation</strong></summary>
+<summary><strong>💻 Tecnología y creación</strong></summary>
 
 <br>
 
-Software development
+Desarrollo de software.
 
-Technology
+Tecnología.
 
-Programming
+Programación.
 
-Artificial Intelligence
+Inteligencia Artificial.
 
-Data
+Datos.
 
-Game development
+Desarrollo de videojuegos.
 
-Personal applications and tools
+Aplicaciones y herramientas propias.
 
-Streaming
+Streaming.
 
-YouTube
+YouTube.
 
-TikTok
+TikTok.
 
-Podcasting
+Podcast.
 
-Content creation
+Creación de contenido.
 
 </details>
 
 <details>
-<summary><strong>🏛️ History, Archaeology & Cultures</strong></summary>
+<summary><strong>🏛️ Historia, arqueología y culturas</strong></summary>
 
 <br>
 
-Archaeology
+Arqueología.
 
-Archaeological sites
+Zonas arqueológicas.
 
-History
+Historia.
 
-Geography
+Geografía.
 
-Ancient civilizations
+Civilizaciones antiguas.
 
-Ancient cultures
+Culturas antiguas.
 
-Medieval history
+Era Medieval.
 
-Vikings
+Vikingos.
 
-Gods and deities
+Dioses.
 
-Cults
+Cultos.
 
-Mythology
+Mitologías.
 
-Legends
+Leyendas.
 
-Religions and belief systems
+Religiones y creencias.
 
-Ancient technology
+Tecnología antigua.
 
-Historical weapons
+Armas históricas.
 
-Historical armor
+Armaduras históricas.
 
 </details>
 
 <details>
-<summary><strong>🌿 Nature & Sciences</strong></summary>
+<summary><strong>🌿 Naturaleza y ciencias</strong></summary>
 
 <br>
 
-Biology
+Biología.
 
-Zoology
+Zoología.
 
-Flora
+Flora.
 
-Fauna
+Fauna.
 
-Reptiles
+Reptiles.
 
-Aquatic life
+Mundo acuático.
 
-Minerals
+Minerales.
 
-Geology
+Geología.
 
-Astronomy
+Astronomía.
 
-Ecology
+Ecología.
 
-Nature observation
+Observación de la naturaleza.
 
-Hiking
+Senderismo.
 
-Exploration
+Exploración.
 
 </details>
 
 <details>
-<summary><strong>🔎 Mystery & the Unknown</strong></summary>
+<summary><strong>🔎 Misterio y mundo desconocido</strong></summary>
 
 <br>
 
-Mystery
+Misterio.
 
-Paranormal phenomena
+Paranormal.
 
-Witchcraft
+Brujería.
 
-Santería
+Santería.
 
-Magic
+Magia.
 
-Demonology
+Demonología.
 
-Legends
+Leyendas.
 
-Cults
+Cultos.
 
-Folklore
+Folclore.
 
-Abandoned places
+Lugares abandonados.
 
-Urbex
+Urbex.
 
-Investigation of unusual phenomena
+Investigación de fenómenos extraños.
 
 </details>
 
 <details>
-<summary><strong>🏋️ Physical Development, Combat & Survival</strong></summary>
+<summary><strong>🏋️ Cuerpo, combate y habilidades físicas</strong></summary>
 
 <br>
 
-Gym
+Gym.
 
-Muscle development
+Desarrollo muscular.
 
-Strength
+Fuerza.
 
-Physical endurance
+Resistencia física.
 
-Wrestling
+Lucha libre.
 
-Combat
+Combate.
 
-Hiking
+Senderismo.
 
-Exploration
+Exploración.
 
-Survival
+Supervivencia.
 
 </details>
 
 <details>
-<summary><strong>⚒️ Craftsmanship & Fabrication</strong></summary>
+<summary><strong>⚒️ Oficios y fabricación</strong></summary>
 
 <br>
 
-Carpentry
+Carpintería.
 
-Blacksmithing
+Herrería.
 
-Metallurgy
+Metalurgia.
 
-Tool making
+Fabricación de herramientas.
 
-Historical weapons
+Armas históricas.
 
-Armor
+Armaduras.
 
-Crafting
+Crafteo.
 
-Manual construction
+Construcción manual.
 
 </details>
 
 <details>
-<summary><strong>🍳 Practical Skills & Cooking</strong></summary>
+<summary><strong>🍳 Vida práctica</strong></summary>
 
 <br>
 
-Cooking
+Cocina.
 
-Cooking related to travel and exploration
+Cocina relacionada con viajes y exploración.
 
-Nutrition
+Alimentación.
 
-Physical preparation
-
-Practical skills
+Preparación física.
 
 </details>
 
-Currently Exploring
+🔭 Cosas que quiero seguir explorando
 
-Artificial Intelligence
-Data Engineering
-Big Data
-Visual Analytics
-Software Architecture
-SaaS
-Mobile Development
-Game Development
-GIS
-Location Intelligence
-Automation
-Computer Vision
-IoT
-Telemetry
-Cloud Computing
-DevOps
+Inteligencia Artificial · Data Engineering · Big Data · Visual Analytics · Arquitectura de Software · SaaS · Mobile · Game Development · GIS · Location Intelligence · Automatización · Computer Vision · IoT · Telemetría · Cloud · DevOps
 
-Development Philosophy
+💭 Cómo entiendo el desarrollo
 
-For me, software development is not only about writing code.
+Para mí, desarrollar software no es únicamente escribir código.
 
-A good solution starts by understanding the problem, the people involved and the business rules behind it.
-
-Problem
+Problema
    ↓
-Analysis
+Análisis
    ↓
-Business Rules
+Reglas de negocio
    ↓
-Modeling
+Modelado
    ↓
-Architecture
+Arquitectura
    ↓
-Database
+Base de datos
    ↓
 Backend / APIs
    ↓
 Frontend / Mobile
    ↓
-Integrations
+Integraciones
    ↓
-Testing
+Pruebas
    ↓
-Data & Analytics
+Datos / Indicadores
    ↓
-Continuous Improvement
+Mejora continua
 
-I am especially interested in projects where understanding the real-world operation is just as important as choosing the right technology.
-
-Professional Interests
-
-Software Architecture
-
-Enterprise Software
-
-SaaS
-
-Mobile Applications
-
-Artificial Intelligence
-
-Data Engineering
-
-Big Data
-
-Visual Analytics
-
-Business Intelligence
-
-Geospatial Systems
-
-GIS
-
-Logistics
-
-Route Optimization
-
-Automation
-
-Computer Vision
-
-IoT
-
-Telemetry
-
-Game Development
-
-Cloud Computing
-
-DevOps
+Me gustan especialmente los proyectos donde entender la operación real es tan importante como elegir la tecnología correcta.
 
 <div align="center">
 
-Building software. Understanding systems. Exploring ideas.
+Construyendo software, entendiendo sistemas y explorando ideas. 🚀
 
 Software Engineering · Mobile · Data · Analytics · Geospatial · Game Development
 
